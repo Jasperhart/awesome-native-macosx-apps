@@ -1272,3 +1272,23 @@ If this list helps you discover useful apps, consider starring the repository.
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this work.
+
+
+## Rate Limiting
+
+Public API endpoints enforce rate limits:
+
+| Plan | Rate Limit | Burst |
+|------|-----------|-------|
+| Free | 60 req/min | 10 |
+| Pro | 1000 req/min | 50 |
+| Enterprise | Custom | Custom |
+
+### Response Headers
+```
+X-RateLimit-Limit: 60
+X-RateLimit-Remaining: 47
+X-RateLimit-Reset: 1705000000
+```
+
+HTTP 429 returned when exceeded. Retry-After header indicates cooldown.
