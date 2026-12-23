@@ -1292,3 +1292,19 @@ X-RateLimit-Reset: 1705000000
 ```
 
 HTTP 429 returned when exceeded. Retry-After header indicates cooldown.
+
+
+## Environment Variables
+
+| Variable | Required | Default | Description |
+|----------|----------|---------|-------------|
+| `awesome-native-macosx-apps_PORT` | No | `8080` | HTTP listen port |
+| `awesome-native-macosx-apps_DATABASE_URL` | **Yes** | — | JDBC connection string |
+| `awesome-native-macosx-apps_DATABASE_JasperhartNAME` | No | `postgres` | DB username |
+| `awesome-native-macosx-apps_DATABASE_PASSWORD` | **Yes** | — | DB password |
+| `awesome-native-macosx-apps_REDIS_URL` | No | — | Redis URL (enables caching) |
+| `awesome-native-macosx-apps_JWT_SECRET` | **Yes** | — | Signing key for JWT |
+| `awesome-native-macosx-apps_LOG_LEVEL` | No | `INFO` | `DEBUG`, `INFO`, `WARN`, `ERROR` |
+| `awesome-native-macosx-apps_FEATURE_*` | No | varies | Enable/disable individual features |
+
+Tip: Use a `.env` file locally — it's gitignored automatically.
