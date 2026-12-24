@@ -1308,3 +1308,12 @@ HTTP 429 returned when exceeded. Retry-After header indicates cooldown.
 | `awesome-native-macosx-apps_FEATURE_*` | No | varies | Enable/disable individual features |
 
 Tip: Use a `.env` file locally — it's gitignored automatically.
+
+
+## Acknowledgements
+This work builds on many great open-source projects:
+- https://github.com/example/example
+- https://github.com/another/dep
+Special thanks to all researchers and developers.
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
